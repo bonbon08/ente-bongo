@@ -1,0 +1,8 @@
+post_install() {
+  echo ">> Die Tipp-Ente liest Tastendruecke aus /dev/input."
+  echo ">> Dein Benutzer muss dafuer in der Gruppe 'input' sein:"
+  echo ">>   sudo usermod -aG input \$USER   (danach neu anmelden)"
+  echo ">> Sie startet automatisch beim Anmelden. Abschalten: Rechtsklick -> Beenden,"
+  echo ">> dauerhaft ueber GNOME Tweaks -> Autostart oder eine eigene"
+  echo ">> ~/.config/autostart/ente-bongo.desktop mit 'Hidden=true'."
+}

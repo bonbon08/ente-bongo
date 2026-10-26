@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Tipp-Ente
+GenericName=Desktop-Ente
+Comment=Eine Ente, die bei jedem Tastendruck auf ihre Tastatur pickt
+Exec=ente-bongo
+Icon=ente-bongo
+Terminal=false
+Categories=Game;Amusement;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
