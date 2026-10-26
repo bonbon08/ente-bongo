@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-2 – 2026-10-26
+
+- Autorenangabe auf „bonbon“ geändert, Hinweis zu Bongo Cat ergänzt (nur Paket und Doku,
+  keine Änderung am Programm)
+
 ## 1.0.0 – 2026-10-26
 
 Erste Veröffentlichung als Desktop-App.

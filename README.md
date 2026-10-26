@@ -34,7 +34,7 @@ Fertiges Paket von der [Releases-Seite](https://github.com/bonbon08/ente-bongo/r
 herunterladen und installieren:
 
 ```sh
-sudo pacman -U ente-bongo-1.0.0-1-any.pkg.tar.zst
+sudo pacman -U ente-bongo-1.0.0-2-any.pkg.tar.zst
 ```
 
 Oder selbst aus dem Repo bauen:
@@ -136,4 +136,8 @@ die Animationslogik stammen aus dieser Version.
 
 ## Lizenz
 
-[MIT](LICENSE) © 2026 Jan Schmitt
+[MIT](LICENSE) © 2026 bonbon
+
+Die Pixelgrafik der Ente ist eigene Arbeit und steht ebenfalls unter der MIT-Lizenz.
+Dieses Projekt ist ein unabhängiges Fanprojekt und steht in keiner Verbindung zu Bongo Cat
+oder dessen Urhebern. „Bongo Cat“ wird nur zum Vergleich genannt.
