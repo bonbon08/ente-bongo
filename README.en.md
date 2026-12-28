@@ -101,7 +101,7 @@ Or use the startup applications page in GNOME Tweaks.
 | Wayland without XWayland          | ❌ not supported                                   |
 
 The app forces `GDK_BACKEND=x11`, because GNOME allows Wayland windows neither "always on top" nor a fixed
-position. More on this in the [technical write-up](docs/TECHNICAL.md) (German).
+position. More on this in the [technical write-up](docs/en/TECHNICAL.md).
 
 ## Privacy
 
@@ -118,7 +118,7 @@ ente-bongo.svg          icon (generated from the duck pixels)
 PKGBUILD                Arch package
 ente-bongo.install      notes shown after package installation
 tools/render_preview.py renders docs/ente-bongo.gif (needs ImageMagick)
-docs/TECHNICAL.md       technical write-up (German)
+docs/en/TECHNICAL.md    technical write-up (German: docs/TECHNICAL.md)
 ```
 
 After changing files that go into the package, update the checksums in the `PKGBUILD` with `makepkg -g`,
