@@ -1,5 +1,7 @@
 # 🦆 Tipp-Ente (ente-bongo)
 
+**Deutsch** | [English](README.en.md)
+
 <p align="center">
   <img src="docs/ente-bongo.gif" alt="Die Tipp-Ente pickt auf ihre Tastatur" width="192">
 </p>
